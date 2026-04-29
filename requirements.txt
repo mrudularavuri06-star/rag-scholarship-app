@@ -1,0 +1,14 @@
+streamlit
+torch
+transformers
+sentence-transformers
+faiss-cpu
+pandas
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+beautifulsoup4
+requests
+lxml
+html5lib
